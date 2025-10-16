@@ -1,3 +1,5 @@
+package Modelo;
+
 public enum Movimentacao {
 	NENHUMA,
 	COMPRA,

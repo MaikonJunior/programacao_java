@@ -1,3 +1,5 @@
+package Modelo;
+
 public class Hora {
 	private byte horas;
 	private byte minutos;

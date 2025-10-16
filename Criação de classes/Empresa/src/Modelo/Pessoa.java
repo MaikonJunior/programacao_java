@@ -1,19 +1,28 @@
-public class Pessoa {
-	String nome;
-	Endereco endereco;
-	Telefone telefone;
-	String email;
-	float pontuacao;
-	String foto;
-	String observacoes;
+package Modelo;
+
+public abstract class Pessoa {
+	private String nome;
+	private Endereco endereco;
+	private Telefone telefone;
+	private String email;
+	private float pontuacao;
+	private String foto;
+	private String observacoes;
 	
 	public Pessoa(){
-		this.nome = "-";
+		this.nome = "";
+		this.endereco = null;
+		this.telefone = null;
+		this.email = "";
+		this.pontuacao = 0.0f;
+		this.foto = "";
+		this.observacoes = "";
 	}
 	
 	public String getNome(){
 		return this.nome;
 	}
+	
 	public void setNome(String nome){
 		this.nome = nome;
 	}
@@ -65,4 +74,6 @@ public class Pessoa {
 	public void setObservacoes(String observacoes) {
 		this.observacoes = observacoes;
 	}
+
+	public abstract String toString();
 }
