@@ -1,3 +1,5 @@
+package Modelo;
+
 public enum TipoEntrega {
 	RETIRADA_LOCAL,
 	UBER,

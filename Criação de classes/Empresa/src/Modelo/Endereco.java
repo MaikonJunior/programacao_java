@@ -1,3 +1,5 @@
+package Modelo;
+
 public class Endereco {
 	private String endereco;
 	private String numero;
@@ -71,5 +73,16 @@ public class Endereco {
 	
 	public void setPais(String pais) {
 		this.pais = pais;
+	}
+
+	public String toString(){
+		return 
+		"Endereco: " + this.getEndereco() + "\r\n" +
+		"Numero: " + this.getNumero() + "\r\n" +
+		"Complemento: " + this.getComplemento() + "\r\n" +
+		"Bairro: " + this.getBairro() + "\r\n" +
+		"Cidade: " + this.getCidade() + "\r\n" +
+		"Estado: " + this.getEstado() + "\r\n" +
+		"Pais: " + this.getPais();
 	}
 }

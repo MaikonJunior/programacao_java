@@ -1,10 +1,6 @@
+package Modelo;
+
 public class Data {
-	// comentario de uma linha
-	
-	/*
-	 * comentario de varias linhas
-	 * 
-	 */
 	private short ano;
 	private byte mes;
 	private byte dia;
@@ -13,6 +9,12 @@ public class Data {
 		this.ano = -1;
 		this.mes = -1;
 		this.dia = -1;
+	}
+
+	public Data(byte dia, byte mes, short ano){
+		this.ano = ano;
+		this.mes = mes;
+		this.dia = dia;
 	}
 	
 	public void setAno(short ano){
@@ -37,5 +39,10 @@ public class Data {
 	
 	public byte getDia(){
 		return this.dia;
+	}
+
+	public String toString(){
+		// https://docs.oracle.com/javase/8/docs/api/java/lang/String.html
+		return String.format("%02d/%02d/%4d", this.getDia(), this.getMes(), this.getAno() );
 	}
 }

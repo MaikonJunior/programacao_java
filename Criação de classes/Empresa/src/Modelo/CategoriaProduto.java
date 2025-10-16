@@ -1,3 +1,5 @@
+package Modelo;
+
 public enum CategoriaProduto {
 	NENHUMA,
 	BEBIDAS,
